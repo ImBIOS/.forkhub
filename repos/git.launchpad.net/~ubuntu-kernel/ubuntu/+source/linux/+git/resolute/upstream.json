@@ -1,0 +1,6 @@
+{
+  "upstream_url": "https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/resolute",
+  "upstream_remote": "upstream",
+  "upstream_main_branch": "master-next",
+  "schedule": "manual"
+}

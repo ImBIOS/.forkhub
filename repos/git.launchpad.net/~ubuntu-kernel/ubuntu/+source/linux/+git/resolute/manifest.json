@@ -1,0 +1,16 @@
+{
+  "target_repo": "git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/resolute",
+  "upstream_main_branch": "master-next",
+  "upstream_remote": "upstream",
+  "is_fork": false,
+  "schedule": "manual",
+  "patches": {
+    "ax201-stock-width-82fx": {
+      "status": "draft",
+      "version": "1.0.0",
+      "author": "ImBIOS",
+      "last_realized_against_commit": null
+    }
+  },
+  "apply_order": ["ax201-stock-width-82fx"]
+}
